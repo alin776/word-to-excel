@@ -1,0 +1,9 @@
+python-docx>=0.8.11
+openpyxl>=3.0.9
+websockets>=10.0
+requests>=2.25.1
+tkinter-tooltip>=2.0.0
+pillow>=8.0.0
+pyinstaller>=4.0
+beautifulsoup4>=4.9.0
+lxml>=4.6.0
